@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <Itf Name="ITF_ProximitySensor" Id="{7d8ee138-6d96-4085-af52-1a4c6863368e}">
+    <Declaration><![CDATA[INTERFACE ITF_ProximitySensor
+]]></Declaration>
+    <Folder Name="Methods" Id="{bce8b804-309b-4755-b030-4bca348d9926}" />
+    <Method Name="Available" Id="{22b0c871-f246-4f44-8140-96dd7ef59681}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD Available : BOOL
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="Detected" Id="{473b22c7-b63f-4ac1-b4bd-8f462c17fab6}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD Detected : BOOL
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="Fault" Id="{f056642c-ddf2-4aed-b7b4-e409dab0d094}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD Fault : BOOL
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="State" Id="{61233b3a-e3de-47aa-8c4d-02ae6c7ea464}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD State : BOOL
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+  </Itf>
+</TcPlcObject>
