@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <DUT Name="E_LightSensorState" Id="{8474ccd5-49f0-4b72-9e62-122617399020}">
+    <Declaration><![CDATA[{attribute 'qualified_only'}
+{attribute 'strict'}
+{attribute 'to_string'}
+TYPE E_LightSensorState :
+(
+	Unknown := 0,
+	BeamClear,
+	BeamInterrupted,
+	Faulted, 
+	Unavailable
+END_TYPE
+]]></Declaration>
+  </DUT>
+</TcPlcObject>

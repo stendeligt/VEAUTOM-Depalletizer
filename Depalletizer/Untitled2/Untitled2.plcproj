@@ -17,6 +17,9 @@
     <LibraryReferences>{1f8dcc3f-3270-4e5e-baf6-02cb5c0ac6fe}</LibraryReferences>
   </PropertyGroup>
   <ItemGroup>
+    <Compile Include="DUTs\E_LightSensorState.TcDUT">
+      <SubType>Code</SubType>
+    </Compile>
     <Compile Include="DUTs\E_ProximitySensorState.TcDUT">
       <SubType>Code</SubType>
     </Compile>
@@ -83,10 +86,10 @@
     <Compile Include="POUs\02_Equipment\FB_Equipment.TcPOU">
       <SubType>Code</SubType>
     </Compile>
-    <Compile Include="POUs\03_Control\01_Naderingssensor\FB_ProximitySensor.TcPOU">
+    <Compile Include="POUs\03_Control\01_ProximitySensor\FB_ProximitySensor.TcPOU">
       <SubType>Code</SubType>
     </Compile>
-    <Compile Include="POUs\03_Control\01_Naderingssensor\ITF_ProximitySensor.TcIO">
+    <Compile Include="POUs\03_Control\01_ProximitySensor\ITF_ProximitySensor.TcIO">
       <SubType>Code</SubType>
     </Compile>
     <Compile Include="POUs\03_Control\FB_Control.TcPOU">
@@ -117,7 +120,7 @@
     <Folder Include="POUs\02_Equipment\07_Blikjesband" />
     <Folder Include="POUs\02_Equipment\08_Besturing" />
     <Folder Include="POUs\03_Control" />
-    <Folder Include="POUs\03_Control\01_Naderingssensor" />
+    <Folder Include="POUs\03_Control\01_ProximitySensor" />
     <Folder Include="POUs\04_Management" />
     <Folder Include="POUs\04_Management\HMI" />
     <Folder Include="POUs\04_Management\Alarmmanager" />
