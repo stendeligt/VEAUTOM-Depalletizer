@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <Itf Name="ITF_DistanceSensor" Id="{288ce03d-f1c5-43a1-b228-191c8f035804}">
+    <Declaration><![CDATA[INTERFACE ITF_DistanceSensor
+]]></Declaration>
+    <Folder Name="Methods" Id="{b88bcc79-f511-4b48-b2dc-a989a79aa8ff}" />
+    <Method Name="Distance" Id="{8d4efdca-0362-4c02-bc34-6ae3fec2beeb}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD Distance : REAL
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="Fault" Id="{446ce9e3-560e-4c99-855b-7cc2fe5dfcd8}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD Fault : BOOL
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="OutOfRange" Id="{22d34d6d-19ad-457b-89f5-d05655b48220}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD OutOfRange : BOOL
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="State" Id="{7018d58b-b785-46d7-bfc4-f5112d131dab}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD State : E_DistanceSensorState
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="Valid" Id="{9d4ca6fb-b7e7-4bc0-a502-d5629900c5ca}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD Valid : BOOL
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+  </Itf>
+</TcPlcObject>

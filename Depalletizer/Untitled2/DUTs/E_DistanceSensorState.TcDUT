@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <DUT Name="E_DistanceSensorState" Id="{fd85943d-c85a-4896-be2d-e243086f68c9}">
+    <Declaration><![CDATA[{attribute 'qualified_only'}
+{attribute 'strict'}
+{attribute 'to_string'}
+TYPE E_DistanceSensorState :
+(
+	Unknown := 0,
+	Notready,
+	Measuring,
+	ValidMeasurement, 
+	OutOfRange,
+	Faulted
+);
+END_TYPE
+]]></Declaration>
+  </DUT>
+</TcPlcObject>

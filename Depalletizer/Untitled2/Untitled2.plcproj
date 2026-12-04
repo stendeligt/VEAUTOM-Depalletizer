@@ -17,6 +17,9 @@
     <LibraryReferences>{1f8dcc3f-3270-4e5e-baf6-02cb5c0ac6fe}</LibraryReferences>
   </PropertyGroup>
   <ItemGroup>
+    <Compile Include="DUTs\E_DistanceSensorState.TcDUT">
+      <SubType>Code</SubType>
+    </Compile>
     <Compile Include="DUTs\E_LightSensorState.TcDUT">
       <SubType>Code</SubType>
     </Compile>
@@ -98,6 +101,12 @@
     <Compile Include="POUs\03_Control\02_LightSensor\ITF_LightSensor.TcIO">
       <SubType>Code</SubType>
     </Compile>
+    <Compile Include="POUs\03_Control\03_DistanceSensor\FB_DistanceSensor.TcPOU">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="POUs\03_Control\03_DistanceSensor\ITF_DistanceSensor.TcIO">
+      <SubType>Code</SubType>
+    </Compile>
     <Compile Include="POUs\03_Control\FB_Control.TcPOU">
       <SubType>Code</SubType>
     </Compile>
@@ -128,6 +137,7 @@
     <Folder Include="POUs\03_Control" />
     <Folder Include="POUs\03_Control\01_ProximitySensor" />
     <Folder Include="POUs\03_Control\02_LightSensor" />
+    <Folder Include="POUs\03_Control\03_DistanceSensor" />
     <Folder Include="POUs\04_Management" />
     <Folder Include="POUs\04_Management\HMI" />
     <Folder Include="POUs\04_Management\Alarmmanager" />
@@ -158,8 +168,8 @@
   <ProjectExtensions>
     <PlcProjectOptions>
       <XmlArchive>
-        <Data>
-          <o xml:space="preserve" t="OptionKey">
+  <Data>
+    <o xml:space="preserve" t="OptionKey">
       <v n="Name">"&lt;ProjectRoot&gt;"</v>
       <d n="SubKeys" t="Hashtable" ckt="String" cvt="OptionKey">
         <v>{192FAD59-8248-4824-A8DE-9177C94C195A}</v>
@@ -229,14 +239,14 @@
       </d>
       <d n="Values" t="Hashtable" />
     </o>
-        </Data>
-        <TypeList>
-          <Type n="Boolean">System.Boolean</Type>
-          <Type n="Hashtable">System.Collections.Hashtable</Type>
-          <Type n="OptionKey">{54dd0eac-a6d8-46f2-8c27-2f43c7e49861}</Type>
-          <Type n="String">System.String</Type>
-        </TypeList>
-      </XmlArchive>
+  </Data>
+  <TypeList>
+    <Type n="Boolean">System.Boolean</Type>
+    <Type n="Hashtable">System.Collections.Hashtable</Type>
+    <Type n="OptionKey">{54dd0eac-a6d8-46f2-8c27-2f43c7e49861}</Type>
+    <Type n="String">System.String</Type>
+  </TypeList>
+</XmlArchive>
     </PlcProjectOptions>
   </ProjectExtensions>
 </Project>

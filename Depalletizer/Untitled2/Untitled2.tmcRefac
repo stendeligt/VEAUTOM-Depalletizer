@@ -56,5 +56,10 @@
       <From>E_NaderingssensorStatus</From>
       <To>E_ProximitySensorState</To>
     </RenamedType>
+    <RenamedType>
+      <Type guid="fd85943d-c85a-4896-be2d-e243086f68c9">E_DISTANCESENSOR</Type>
+      <From>E_DistanceSensor</From>
+      <To>E_DistanceSensorState</To>
+    </RenamedType>
   </Renames>
 </Refactors>
