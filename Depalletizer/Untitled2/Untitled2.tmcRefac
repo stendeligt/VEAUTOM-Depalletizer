@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Refactors>
+  <Renames>
+    <RenamedType>
+      <Type guid="22b0c871-f246-4f44-8140-96dd7ef59681">BESCHIKBAAR</Type>
+      <From>Beschikbaar</From>
+      <To>Available</To>
+    </RenamedType>
+    <RenamedType>
+      <Type guid="d9dfc81e-6b4b-41ef-b1e1-5f5d4464d0cd">BESCHIKBAAR</Type>
+      <From>Beschikbaar</From>
+      <To>Available</To>
+    </RenamedType>
+    <RenamedType>
+      <Type guid="473b22c7-b63f-4ac1-b4bd-8f462c17fab6">GEDETECTEERD</Type>
+      <From>Gedetecteerd</From>
+      <To>Detected</To>
+    </RenamedType>
+    <RenamedType>
+      <Type guid="5bc50920-df68-42f4-b4f7-34cab408505b">GEDETECTEERD</Type>
+      <From>Gedetecteerd</From>
+      <To>Detected</To>
+    </RenamedType>
+    <RenamedType>
+      <Type guid="61233b3a-e3de-47aa-8c4d-02ae6c7ea464">STATUS</Type>
+      <From>Status</From>
+      <To>State</To>
+    </RenamedType>
+    <RenamedType>
+      <Type guid="c9737244-ba38-4bdc-a2ff-e7aa7cb7f37d">STATUS</Type>
+      <From>Status</From>
+      <To>State</To>
+    </RenamedType>
+    <RenamedType>
+      <Type guid="f056642c-ddf2-4aed-b7b4-e409dab0d094">STORING</Type>
+      <From>Storing</From>
+      <To>Fault</To>
+    </RenamedType>
+    <RenamedType>
+      <Type guid="f7d07a38-129d-4b80-a2f4-5a7de015acf4">STORING</Type>
+      <From>Storing</From>
+      <To>Fault</To>
+    </RenamedType>
+    <RenamedType>
+      <Type guid="7d8ee138-6d96-4085-af52-1a4c6863368e">ITF_NADERINGSSENSOR</Type>
+      <From>ITF_Naderingssensor</From>
+      <To>ITF_ProximitySensor</To>
+    </RenamedType>
+    <RenamedType>
+      <Type guid="5d6f0412-e81b-41c6-b3a6-28afc031cad5">FB_NADERINGSSENSOR</Type>
+      <From>FB_Naderingssensor</From>
+      <To>FB_ProximitySensor</To>
+    </RenamedType>
+    <RenamedType>
+      <Type guid="579758c6-e5d7-4556-97fc-8cf58aa0c1d7">E_NADERINGSSENSORSTATUS</Type>
+      <From>E_NaderingssensorStatus</From>
+      <To>E_ProximitySensorState</To>
+    </RenamedType>
+  </Renames>
+</Refactors>

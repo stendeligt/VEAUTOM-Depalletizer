@@ -23,7 +23,7 @@ END_VAR
 ]]></Declaration>
     </Method>
     <Method Name="State" Id="{61233b3a-e3de-47aa-8c4d-02ae6c7ea464}" FolderPath="Methods\">
-      <Declaration><![CDATA[METHOD State : BOOL
+      <Declaration><![CDATA[METHOD State : E_ProximitySensorState
 VAR_INPUT
 END_VAR
 ]]></Declaration>

@@ -11,6 +11,7 @@ TYPE E_LightSensorState :
 	BeamInterrupted,
 	Faulted, 
 	Unavailable
+);
 END_TYPE
 ]]></Declaration>
   </DUT>
