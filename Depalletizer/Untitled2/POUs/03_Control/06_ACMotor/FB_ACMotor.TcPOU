@@ -54,8 +54,10 @@ METHOD Running : BOOL
       </Implementation>
     </Method>
     <Method Name="Speed" Id="{4a7c98c4-173a-4fb1-9ac4-d6dcfc56f19a}" FolderPath="Methods\">
-      <Declaration><![CDATA[{warning 'Add method implementation '}
-METHOD Speed
+      <Declaration><![CDATA[METHOD Speed
+VAR_INPUT
+    Speed : REAL;
+END_VAR
 ]]></Declaration>
       <Implementation>
         <ST><![CDATA[]]></ST>

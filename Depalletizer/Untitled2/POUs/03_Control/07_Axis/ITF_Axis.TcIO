@@ -1,0 +1,74 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <Itf Name="ITF_Axis" Id="{98cbdc07-2a5f-4334-bf1b-a2d38a1f0911}">
+    <Declaration><![CDATA[INTERFACE ITF_Axis
+]]></Declaration>
+    <Folder Name="Methods" Id="{88adc8b5-1405-45c2-8584-d794710acff5}" />
+    <Method Name="ActualPosition" Id="{3a83dce3-dd3f-4ed4-8cf1-01eb1d889e2e}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD ActualPosition : LREAL
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="Disable" Id="{4f371109-be98-4f29-9de4-928756863bc0}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD Disable
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="Enable" Id="{41416aa5-f6fd-4d39-b5a9-a83f023f3a07}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD Enable
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="Enabled" Id="{c3fe9e8d-8fcc-4081-8e51-5ffcae44e51f}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD Enabled : BOOL
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="Home" Id="{0c11f6d1-2587-4bea-928f-6a8cb6040a39}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD Home
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="Homed" Id="{d690c519-0657-4e4f-b0f6-78eed0cb9480}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD Homed : BOOL
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="MoveToPosition" Id="{34a2d2fa-eeae-4c3e-a935-1279298aeaf8}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD MoveToPosition
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="Moving" Id="{ea18c699-1a5d-42b1-bc4b-4fdbe2788d70}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD Moving : BOOL
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="Reset" Id="{0a15a73c-d323-4dcc-a7c3-5c4638be7588}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD Reset
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="State" Id="{d76fac56-6aba-4760-a196-5b04fa40b299}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD State : E_AxisState
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="Stop" Id="{2a8b4225-70aa-4467-a34b-aacced1d32ef}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD Stop
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+  </Itf>
+</TcPlcObject>
