@@ -1,0 +1,62 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <Itf Name="ITF_ACMotor" Id="{2067a108-7774-4c7f-bd74-0395f815aff0}">
+    <Declaration><![CDATA[INTERFACE ITF_ACMotor
+]]></Declaration>
+    <Folder Name="Methods" Id="{cea64eda-7929-463d-adc1-5d45a3f1d946}" />
+    <Method Name="ActualSpeed" Id="{7fee13c3-0d22-4c44-bbed-c13a96646081}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD ActualSpeed : REAL
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="Available" Id="{8f516c40-52b8-47f6-adad-bcf62e7cf761}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD Available : BOOL
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="Fault" Id="{a1db8f20-ac4d-42f3-88a8-28603983c977}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD Fault : BOOL
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="Reset" Id="{50e4fc89-ca0c-426c-873d-f198b6993bec}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD Reset
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="Running" Id="{f377eedd-891b-43ea-9743-0d052c357335}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD Running : BOOL
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="Speed" Id="{fa79e146-477f-4407-98ce-652379b5b0f1}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD Speed
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="Start" Id="{8508fff1-47a4-44ac-8d5d-7aadd657bb17}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD Start
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="State" Id="{940c3edf-39ec-4b17-ab6b-ab468f06b011}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD State : E_ACMotorState
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="Stop" Id="{6c7d7687-4030-467e-9051-69a9431a8671}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD Stop
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+  </Itf>
+</TcPlcObject>
