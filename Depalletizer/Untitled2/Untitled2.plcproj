@@ -26,6 +26,9 @@
     <Compile Include="DUTs\E_LimitSwitchState.TcDUT">
       <SubType>Code</SubType>
     </Compile>
+    <Compile Include="DUTs\E_PressureSensorState.TcDUT">
+      <SubType>Code</SubType>
+    </Compile>
     <Compile Include="DUTs\E_ProximitySensorState.TcDUT">
       <SubType>Code</SubType>
     </Compile>
@@ -116,6 +119,12 @@
     <Compile Include="POUs\03_Control\04_LimitSwitch\ITF_LimitSwitch.TcIO">
       <SubType>Code</SubType>
     </Compile>
+    <Compile Include="POUs\03_Control\05_PressureSensor\FB_PressureSensor.TcPOU">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="POUs\03_Control\05_PressureSensor\ITF_PressureSensor.TcIO">
+      <SubType>Code</SubType>
+    </Compile>
     <Compile Include="POUs\03_Control\FB_Control.TcPOU">
       <SubType>Code</SubType>
     </Compile>
@@ -148,6 +157,7 @@
     <Folder Include="POUs\03_Control\02_LightSensor" />
     <Folder Include="POUs\03_Control\03_DistanceSensor" />
     <Folder Include="POUs\03_Control\04_LimitSwitch" />
+    <Folder Include="POUs\03_Control\05_PressureSensor" />
     <Folder Include="POUs\04_Management" />
     <Folder Include="POUs\04_Management\HMI" />
     <Folder Include="POUs\04_Management\Alarmmanager" />

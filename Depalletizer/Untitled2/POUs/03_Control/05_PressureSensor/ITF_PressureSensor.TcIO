@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <Itf Name="ITF_PressureSensor" Id="{7850256a-b9f0-457b-813f-ad69b57511a9}">
+    <Declaration><![CDATA[INTERFACE ITF_PressureSensor
+]]></Declaration>
+    <Folder Name="Methods" Id="{5bbdeacd-9e60-4850-b1ca-194a19401d57}" />
+    <Method Name="Fault" Id="{afe5beb1-c163-4133-b06c-5790c2d46829}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD Fault : BOOL
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="Pressure" Id="{4ea7f7bc-afae-4ad0-933e-e587484c847a}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD Pressure : REAL
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="PressureOK" Id="{0804e601-ee51-4f86-b986-8afeda42e7cd}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD PressureOK : BOOL
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="PressureTooHigh" Id="{736dcb92-451b-4272-828d-9aeecf71d4df}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD PressureTooHigh : BOOL
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="PressureTooLow" Id="{069e1b25-f8f7-4284-857f-89b73e217331}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD PressureTooLow : BOOL
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="State" Id="{7291717e-c394-420e-b64a-f8d9c1080b0e}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD State : E_PressureSensorState
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+  </Itf>
+</TcPlcObject>

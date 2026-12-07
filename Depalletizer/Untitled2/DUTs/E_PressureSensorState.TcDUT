@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <DUT Name="E_PressureSensorState" Id="{fdb6f200-dc0e-401b-a4cb-0afdd8261fb2}">
+    <Declaration><![CDATA[{attribute 'qualified_only'}
+{attribute 'strict'}
+{attribute 'to_string'}
+TYPE E_PressureSensorState :
+(
+	Unknown := 0,
+	NotReady,
+	Measuring, 
+	PressureOK,
+	PressureTooLow,
+	PressureTooHigh,
+	Faulted
+);
+END_TYPE
+]]></Declaration>
+  </DUT>
+</TcPlcObject>
