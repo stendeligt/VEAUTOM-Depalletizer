@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <Itf Name="ITF_LimitSwitch" Id="{61c75e49-24ef-45d2-bba3-aa538fc8c59d}">
+    <Declaration><![CDATA[INTERFACE ITF_LimitSwitch
+]]></Declaration>
+    <Folder Name="Methods" Id="{b6dd22e0-5888-4a88-bc87-b9f76bad86d9}" />
+    <Method Name="Fault" Id="{b9faeff4-d10f-495f-9c78-43882c3a97a1}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD Fault : BOOL
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="NotReached" Id="{072db8e7-4af4-4bd5-bd9a-0c6920b521e1}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD NotReached : BOOL
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="Reached" Id="{201282e2-8bee-4877-b80f-cae470f3582b}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD Reached : BOOL
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="State" Id="{221af2de-eac2-4e37-8d38-b45b538dd8d6}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD State : E_LimitSwitchState
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+  </Itf>
+</TcPlcObject>

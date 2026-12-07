@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <DUT Name="E_LimitSwitchState" Id="{9c17f491-0761-48f4-8246-485389269339}">
+    <Declaration><![CDATA[{attribute 'qualified_only'}
+{attribute 'strict'}
+{attribute 'to_string'}
+TYPE E_LimitSwitchState :
+(
+	Unknown := 0,
+	NotReached,
+	Reached,
+	Faulted,
+	Unavailable
+);
+END_TYPE
+]]></Declaration>
+  </DUT>
+</TcPlcObject>
