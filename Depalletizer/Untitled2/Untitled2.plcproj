@@ -32,6 +32,9 @@
     <Compile Include="DUTs\E_LightSensorState.TcDUT">
       <SubType>Code</SubType>
     </Compile>
+    <Compile Include="DUTs\E_LightState.TcDUT">
+      <SubType>Code</SubType>
+    </Compile>
     <Compile Include="DUTs\E_LimitSwitchState.TcDUT">
       <SubType>Code</SubType>
     </Compile>
@@ -161,6 +164,12 @@
     <Compile Include="POUs\03_Control\09_PushButton\ITF_PushButton.TcIO">
       <SubType>Code</SubType>
     </Compile>
+    <Compile Include="POUs\03_Control\10_StackLight\FB_StackLight.TcPOU">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="POUs\03_Control\10_StackLight\ITF_StackLight.TcIO">
+      <SubType>Code</SubType>
+    </Compile>
     <Compile Include="POUs\03_Control\FB_Control.TcPOU">
       <SubType>Code</SubType>
     </Compile>
@@ -198,6 +207,7 @@
     <Folder Include="POUs\03_Control\07_Axis" />
     <Folder Include="POUs\03_Control\08_Valve" />
     <Folder Include="POUs\03_Control\09_PushButton" />
+    <Folder Include="POUs\03_Control\10_StackLight" />
     <Folder Include="POUs\04_Management" />
     <Folder Include="POUs\04_Management\HMI" />
     <Folder Include="POUs\04_Management\Alarmmanager" />

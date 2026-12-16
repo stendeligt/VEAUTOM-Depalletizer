@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <Itf Name="ITF_StackLight" Id="{0c352cb0-9df6-4e00-83e1-98343995bc13}">
+    <Declaration><![CDATA[INTERFACE ITF_StackLight
+]]></Declaration>
+    <Folder Name="Methods" Id="{0bedba98-f7c5-41ec-b99c-4585f7b2d514}" />
+    <Method Name="Flashing" Id="{1f01198f-2f94-4a41-87b0-aae6e56b6880}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD Flashing
+VAR_INPUT
+    State : E_LightState;
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="Green" Id="{0ef773a1-4f7f-4bcc-83d8-41bc716551be}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD Green
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="Off" Id="{d7e4f2bd-9540-4568-990c-494c795001a4}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD Off
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="Orange" Id="{625c3fd0-7a9b-4559-a085-e793ac8f208f}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD Orange
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="Red" Id="{40d24ac3-810a-4c13-95de-133ff4204622}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD Red
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="State" Id="{c00778b7-ba2d-4c63-8268-4c3b9ef815a3}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD State : E_LightState
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+  </Itf>
+</TcPlcObject>
