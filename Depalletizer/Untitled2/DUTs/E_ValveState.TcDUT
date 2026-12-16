@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <DUT Name="E_ValveState" Id="{68b83bb8-805e-47d8-9f88-87061ecef1d1}">
+    <Declaration><![CDATA[{attribute 'qualified_only'}
+{attribute 'strict'}
+{attribute 'to_string'}
+TYPE E_ValveState :
+(
+	Unknown := 0,
+	Deenergized,
+	Energized,
+	Opening,
+	Closing,
+	Faulted
+);
+END_TYPE
+]]></Declaration>
+  </DUT>
+</TcPlcObject>

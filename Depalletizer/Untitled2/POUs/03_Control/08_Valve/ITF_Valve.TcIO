@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <Itf Name="ITF_Valve" Id="{ac4fb39f-de03-41ad-9e1b-d771b6c8dc03}">
+    <Declaration><![CDATA[INTERFACE ITF_Valve
+]]></Declaration>
+    <Folder Name="Methods" Id="{35190ad2-df78-4ecf-8f83-386960586f7a}" />
+    <Method Name="Close" Id="{850304d8-fe44-4f2a-b87a-466b7fc04c8b}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD Close
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="Energized" Id="{e3df1c7d-9516-413e-8aa8-eacff9185ef6}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD Energized : BOOL
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="Fault" Id="{b7a3a83e-15d1-4897-8b4d-58c7dd8c13ff}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD Fault : BOOL
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="Open" Id="{4c648f04-5312-4c6d-8727-f29448c48be7}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD Open
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="Reset" Id="{8a4e316b-a2ed-4a6a-98ee-ba572c9b2e72}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD Reset
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="State" Id="{a1587666-a9da-42ac-ada3-9294dff07d16}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD State : E_ValveState
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+  </Itf>
+</TcPlcObject>
