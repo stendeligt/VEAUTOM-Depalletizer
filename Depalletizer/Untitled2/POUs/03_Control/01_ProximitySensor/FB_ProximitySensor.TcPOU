@@ -2,15 +2,60 @@
 <TcPlcObject Version="1.1.0.1">
   <POU Name="FB_ProximitySensor" Id="{5d6f0412-e81b-41c6-b3a6-28afc031cad5}" SpecialFunc="None">
     <Declaration><![CDATA[FUNCTION_BLOCK FB_ProximitySensor IMPLEMENTS ITF_ProximitySensor
+
+// Deze variabelen checken via de IO of de naderingssensor ready/beschikbaar is voor gebruik
 VAR_INPUT
+	Input : BOOL;
+	Available : BOOL := TRUE;
+	ChannelError : BOOL := FALSE;
+	InvertSignal : BOOL := FALSE;
 END_VAR
-VAR_OUTPUT
-END_VAR
+
+// Dit zijn interne variabelen die checken wat de huidige status/situatie van de naderingssensor is
 VAR
+	State : E_ProximitySensorState := E_ProximitySensorState.Unknown;
+	Detected : BOOL := FALSE;
+	Fault : BOOL := FALSE;
+	IsAvailable :  BOOL := FALSE;
+	SensorSignal : BOOL := FALSE;
 END_VAR
 ]]></Declaration>
     <Implementation>
-      <ST><![CDATA[]]></ST>
+      <ST><![CDATA[// Controleert of de sensor beschikbaar is
+IsAvailable := Available AND NOT ChannelError;
+
+// Controleert of er een storing aanwezig is
+Fault := ChannelError;
+
+// Verwerkt het sensorsignaal
+IF InvertSignal THEN
+    SensorSignal := NOT Input;
+ELSE
+    SensorSignal := Input;
+END_IF;
+
+// Bepaalt de actuele sensorstatus
+IF NOT Available THEN
+
+    State := E_ProximitySensorState.Unavailable;
+    Detected := FALSE;
+
+ELSIF ChannelError THEN
+
+    State := E_ProximitySensorState.Faulted;
+    Detected := FALSE;
+
+ELSIF SensorSignal THEN
+
+    State := E_ProximitySensorState.ObjectDetected;
+    Detected := TRUE;
+
+ELSE
+
+    State := E_ProximitySensorState.NoObjectDetected;
+    Detected := FALSE;
+
+END_IF;]]></ST>
     </Implementation>
     <Folder Name="Methods" Id="{310b06d1-20f8-45f4-9e9e-db08ea64397f}" />
     <Method Name="Available" Id="{d9dfc81e-6b4b-41ef-b1e1-5f5d4464d0cd}" FolderPath="Methods\">
@@ -18,7 +63,7 @@ END_VAR
 METHOD Available : BOOL
 ]]></Declaration>
       <Implementation>
-        <ST><![CDATA[]]></ST>
+        <ST><![CDATA[Available := Available;]]></ST>
       </Implementation>
     </Method>
     <Method Name="Detected" Id="{5bc50920-df68-42f4-b4f7-34cab408505b}" FolderPath="Methods\">
@@ -26,7 +71,7 @@ METHOD Available : BOOL
 METHOD Detected : BOOL
 ]]></Declaration>
       <Implementation>
-        <ST><![CDATA[]]></ST>
+        <ST><![CDATA[Detected := Detected;]]></ST>
       </Implementation>
     </Method>
     <Method Name="Fault" Id="{f7d07a38-129d-4b80-a2f4-5a7de015acf4}" FolderPath="Methods\">
@@ -34,15 +79,14 @@ METHOD Detected : BOOL
 METHOD Fault : BOOL
 ]]></Declaration>
       <Implementation>
-        <ST><![CDATA[]]></ST>
+        <ST><![CDATA[Fault := Fault;]]></ST>
       </Implementation>
     </Method>
     <Method Name="State" Id="{c9737244-ba38-4bdc-a2ff-e7aa7cb7f37d}" FolderPath="Methods\">
       <Declaration><![CDATA[{warning 'Add method implementation '}
-METHOD State : BOOL
-]]></Declaration>
+METHOD State : E_ProximitySensorState]]></Declaration>
       <Implementation>
-        <ST><![CDATA[]]></ST>
+        <ST><![CDATA[State := State;]]></ST>
       </Implementation>
     </Method>
   </POU>
