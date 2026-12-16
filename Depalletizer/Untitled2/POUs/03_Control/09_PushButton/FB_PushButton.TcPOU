@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <POU Name="FB_PushButton" Id="{22e9d5f7-d415-4c1f-b6a9-cf18028f6740}" SpecialFunc="None">
+    <Declaration><![CDATA[FUNCTION_BLOCK FB_PushButton IMPLEMENTS ITF_PushButton
+VAR_INPUT
+END_VAR
+VAR_OUTPUT
+END_VAR
+VAR
+END_VAR
+]]></Declaration>
+    <Implementation>
+      <ST><![CDATA[]]></ST>
+    </Implementation>
+    <Folder Name="Methods" Id="{f0cc267b-ee04-4dd5-8ca1-f6771084612b}" />
+    <Method Name="FallingEdge" Id="{e66ca3c9-166d-487e-b26b-9ce7de94c2c7}" FolderPath="Methods\">
+      <Declaration><![CDATA[{warning 'Add method implementation '}
+METHOD FallingEdge : BOOL
+]]></Declaration>
+      <Implementation>
+        <ST><![CDATA[]]></ST>
+      </Implementation>
+    </Method>
+    <Method Name="Pressed" Id="{cce39865-1c18-406a-b55c-1107d912e188}" FolderPath="Methods\">
+      <Declaration><![CDATA[{warning 'Add method implementation '}
+METHOD Pressed : BOOL
+]]></Declaration>
+      <Implementation>
+        <ST><![CDATA[]]></ST>
+      </Implementation>
+    </Method>
+    <Method Name="Released" Id="{026b8bcf-ef28-4fd8-ad4f-6e7418952a61}" FolderPath="Methods\">
+      <Declaration><![CDATA[{warning 'Add method implementation '}
+METHOD Released : BOOL
+]]></Declaration>
+      <Implementation>
+        <ST><![CDATA[]]></ST>
+      </Implementation>
+    </Method>
+    <Method Name="RisingEdge" Id="{72455787-986f-4894-ad08-0a4ba06d7bc3}" FolderPath="Methods\">
+      <Declaration><![CDATA[{warning 'Add method implementation '}
+METHOD RisingEdge : BOOL
+]]></Declaration>
+      <Implementation>
+        <ST><![CDATA[]]></ST>
+      </Implementation>
+    </Method>
+    <Method Name="State" Id="{8b8fd27a-c625-4fdb-8ea1-e84900bcaae8}" FolderPath="Methods\">
+      <Declaration><![CDATA[{warning 'Add method implementation '}
+METHOD State : E_ButtonState
+]]></Declaration>
+      <Implementation>
+        <ST><![CDATA[]]></ST>
+      </Implementation>
+    </Method>
+  </POU>
+</TcPlcObject>

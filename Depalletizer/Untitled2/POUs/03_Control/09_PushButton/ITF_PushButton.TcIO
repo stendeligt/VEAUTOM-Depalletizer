@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <Itf Name="ITF_PushButton" Id="{068f115f-092b-4ccb-9891-2d3162648337}">
+    <Declaration><![CDATA[INTERFACE ITF_PushButton
+]]></Declaration>
+    <Folder Name="Methods" Id="{9e1bb84c-ab6b-4a39-9ab6-f4bcc8b7610b}" />
+    <Method Name="FallingEdge" Id="{b827a1dd-2848-4964-ab47-6e8d4d16c977}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD FallingEdge : BOOL
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="Pressed" Id="{c3ee2269-e777-4d2d-ae36-e1b802162f3c}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD Pressed : BOOL
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="Released" Id="{74131711-e23b-409b-b87f-67ca0bd74b8f}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD Released : BOOL
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="RisingEdge" Id="{86c52f3e-9695-4bc0-b5ef-e116ed63145a}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD RisingEdge : BOOL
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+    <Method Name="State" Id="{a751d263-f1a2-488e-acad-7cb5ae10165e}" FolderPath="Methods\">
+      <Declaration><![CDATA[METHOD State : E_ButtonState
+VAR_INPUT
+END_VAR
+]]></Declaration>
+    </Method>
+  </Itf>
+</TcPlcObject>
